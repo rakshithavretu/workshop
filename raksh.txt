@@ -6,7 +6,5 @@ int main()
 int i,a,b;
 scanf("%d",&a);
 printf("enter the first number);
-scanf("%d",&b);
-printf("enter the second number");
 }
 }
